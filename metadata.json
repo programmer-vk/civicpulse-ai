@@ -1,0 +1,12 @@
+{
+  "name": "CivicPulse AI",
+  "description": "An AI-powered civic issue platform that enables citizens to report local issues, auto-captures GPS and media, detects duplicates, calculates priority scores, and provides authorities with SLA dashboards and predictive insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
